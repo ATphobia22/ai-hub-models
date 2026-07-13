@@ -5,7 +5,7 @@ sounddevice==0.5.2
 pyaudio==0.2.14; sys_platform == 'win32'  # provides portaudio libraries on Windows
 torchaudio>=2.4.0,<2.12.0
 torchcodec<0.12
-transformers==4.45
+transformers==5.5.0
 # Dependencies of MeloTTs
 numpy>=2,<3
 txtsplit
