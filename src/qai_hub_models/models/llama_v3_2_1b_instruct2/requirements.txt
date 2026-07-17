@@ -5,6 +5,6 @@ psutil; sys_platform != 'win32'
 wmi; sys_platform == 'win32'
 onnx==1.18.0
 # Must be CPU torch so ONNX export produces consistent op names across environments.
-torch==2.10.0
+torch==2.13.0
 torchvision==0.25.0
 onnxruntime==1.22
