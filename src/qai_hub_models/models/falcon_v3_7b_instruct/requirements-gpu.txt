@@ -4,7 +4,7 @@ transformers==4.45.0
 sentencepiece==0.2.1
 psutil; sys_platform != 'win32'
 wmi; sys_platform == 'win32'
-onnx==1.18.0
+onnx==1.22.0
 torch==2.4.1
 torchvision==0.19.1
 onnxsim==0.5.0
