@@ -1,5 +1,5 @@
 librosa==0.11.0
-nltk==3.9.2
+nltk==3.10.0
 soxr==1.0.0
 sounddevice==0.5.2
 pyaudio==0.2.14; sys_platform == 'win32'  # provides portaudio libraries on Windows
